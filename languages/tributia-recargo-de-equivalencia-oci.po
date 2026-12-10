@@ -1,0 +1,325 @@
+# Copyright (C) Tributia
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: tributia-recargo-de-equivalencia\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: tributia-recargo-de-equivalencia\n"
+"Language: oci\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: includes/admin/class-report-page.php:39 includes/admin/class-report-page.php:85
+msgid "Equivalence surcharge report"
+msgstr "Informe de recargue d'equivaléncia"
+
+#: includes/admin/class-report-page.php:40 includes/admin/class-settings-page.php:38
+msgid "Equivalence surcharge"
+msgstr "Recargue d'equivaléncia"
+
+#: includes/admin/class-report-page.php:78
+msgid "You do not have permission to see this report."
+msgstr "Non as permís entà veir aguest informe."
+
+#: includes/admin/class-report-page.php:92
+msgid "Month"
+msgstr "Mes"
+
+#: includes/admin/class-report-page.php:93
+msgid "Quarter"
+msgstr "Trimèstre"
+
+#: includes/admin/class-report-page.php:94
+msgid "Year"
+msgstr "An"
+
+#: includes/admin/class-report-page.php:95
+msgid "Date range"
+msgstr "Interval de dates"
+
+#. translators: 1: quarter number, 2: year.
+#: includes/admin/class-report-page.php:108
+#, php-format
+msgid "Q%1$d %2$d"
+msgstr "%1$dT %2$d"
+
+#: includes/admin/class-report-page.php:116
+msgid "Show"
+msgstr "Mostrar"
+
+#. translators: %s: comma-separated order statuses.
+#: includes/admin/class-report-page.php:122
+#, php-format
+msgid "Orders by creation date with status: %s. Refunds are subtracted on their own date."
+msgstr "Comandes per data de creacion damb estat: %s. Es reemborsaments se resten ena sua pròpia data."
+
+#: includes/admin/class-report-page.php:129
+msgid "The period is not valid."
+msgstr "Eth periòde non ei valid."
+
+#. translators: 1: first day, 2: last day.
+#: includes/admin/class-report-page.php:151
+#, php-format
+msgid "From %1$s to %2$s"
+msgstr "Deth %1$s ath %2$s"
+
+#: includes/admin/class-report-page.php:157
+msgid "Surcharge rate"
+msgstr "Tipe de recargue"
+
+#: includes/admin/class-report-page.php:158
+msgid "Taxable base"
+msgstr "Basa imposabla"
+
+#: includes/admin/class-report-page.php:159
+msgid "Surcharge"
+msgstr "Recargue"
+
+#: includes/admin/class-report-page.php:160
+msgid "Orders"
+msgstr "Comandes"
+
+#: includes/admin/class-report-page.php:161
+msgid "Refunds"
+msgstr "Reemborsaments"
+
+#: includes/admin/class-report-page.php:166
+msgid "No surcharge in this period."
+msgstr "Non i a recargue en aguest periòde."
+
+#: includes/admin/class-report-page.php:180
+msgid "Total"
+msgstr "Totau"
+
+#: includes/admin/class-settings-page.php:55 includes/class-user-profile.php:72
+msgid "Equivalence surcharge (recargo de equivalencia)"
+msgstr "Recargue d'equivaléncia"
+
+#: includes/admin/class-settings-page.php:56
+msgid "Customers in the regime pay the surcharge on top of VAT, on the same base (shipping included), only for addresses in the peninsula and the Balearic Islands. A valid Spanish tax ID is required."
+msgstr "Es clients en regim paguen eth recargue a mès der IVA, sus era madeisha basa (enviament includit), sonque damb adreces dera peninsula e Baleares. Ei obligatòri un NIF espanhòu valid."
+
+#: includes/admin/class-settings-page.php:61
+msgid "Who pays it"
+msgstr "Qui ac page"
+
+#: includes/admin/class-settings-page.php:62
+msgid "Customers with the role \"Cliente con recargo de equivalencia\""
+msgstr "Clients damb eth ròtle «Cliente con recargo de equivalencia»"
+
+#: includes/admin/class-settings-page.php:68
+msgid "Customers with the \"equivalence surcharge\" box ticked in their user profile"
+msgstr "Clients damb era casa «recargue d'equivaléncia» marcada en sòn perfil d'usuari"
+
+#: includes/admin/class-settings-page.php:74
+msgid "Buyers who tick \"I am a retailer in the equivalence surcharge regime\" at checkout (a valid NIF or NIE is required)"
+msgstr "Crompaires que marquen «Sò comerciant minorista en recargue d'equivaléncia» en checkout (se demane un NIF o NIE valid)"
+
+#: includes/admin/class-settings-page.php:80
+msgid "Allowed CIF types"
+msgstr "Tipes de CIF admetudi"
+
+#: includes/admin/class-settings-page.php:81
+msgid "NIF and NIE are always accepted. Comma-separated CIF entity letters also accepted (default E, J: comunidades de bienes and sociedades civiles). Check it with your adviser."
+msgstr "Eth NIF e eth NIE s'admeten tostemps. Letres de CIF admetudes, separades per comes (per defaut E, J: comunitats de bens e societats civius). Confirma-ac damb eth tòn conselhèr."
+
+#: includes/admin/class-settings-page.php:93
+#, php-format
+msgid "Default surcharge by VAT rate (%)"
+msgstr "Recargue per defaut segontes eth tipe d'IVA (%)"
+
+#: includes/admin/class-settings-page.php:94
+msgid "Values of art. 161 of the Spanish VAT law. They are editable defaults."
+msgstr "Valors der art. 161 dera Lei der IVA. Son valors per defaut modificables."
+
+#: includes/admin/class-settings-page.php:99
+#, php-format
+msgid "VAT 21 %"
+msgstr "IVA 21 %"
+
+#: includes/admin/class-settings-page.php:100
+#, php-format
+msgid "VAT 10 %"
+msgstr "IVA 10 %"
+
+#: includes/admin/class-settings-page.php:101
+#, php-format
+msgid "VAT 4 %"
+msgstr "IVA 4 %"
+
+#: includes/admin/class-settings-page.php:102
+#, php-format
+msgid "VAT 0 %"
+msgstr "IVA 0 %"
+
+#: includes/admin/class-settings-page.php:103
+msgid "Tobacco (tax classes named \"tabaco\" or \"tobacco\")"
+msgstr "Tabac (classes d'impòst nomentades «tabaco» o «tobacco»)"
+
+#: includes/admin/class-settings-page.php:122
+#, php-format
+msgid "Surcharge by tax class (%)"
+msgstr "Recargue per classa d'impòst (%)"
+
+#: includes/admin/class-settings-page.php:123
+msgid "Leave empty to use the default for the VAT rate of the class. Classes with another VAT rate get no surcharge unless you type one."
+msgstr "Deisha-lo en blanc entà utilizar eth valor per defaut deth tipe d'IVA dera classa. Es classes damb un aute tipe d'IVA non pòrten recargue se non n'escriues un."
+
+#: includes/admin/class-settings-page.php:126
+msgid "Standard rate"
+msgstr "Tarifa estandard"
+
+#: includes/admin/class-settings-page.php:135
+msgid "No Spanish VAT rate found for this class."
+msgstr "Non s'a trobat cap tipe d'IVA espanhòu entà aguesta classa."
+
+#. translators: %s: VAT percent.
+#: includes/admin/class-settings-page.php:137
+#, php-format
+msgid "VAT %s %%"
+msgstr "IVA %s %%"
+
+#: includes/admin/class-settings-page.php:138
+msgid "none"
+msgstr "cap"
+
+#: includes/admin/class-settings-page.php:151
+msgid "Advanced"
+msgstr "Avançat"
+
+#: includes/admin/class-settings-page.php:152
+msgid "The plugin manages its own tax rates with the country code \"ZZ\" (they never apply on their own). Do not edit them in the tax tables."
+msgstr "Eth plugin gestione es sues pròpies tarifes d'impòst damb eth còdi de país «ZZ» (jamès s'apliquen soletes). Non les modifiques enes taules d'impòsti."
+
+#: includes/admin/class-settings-page.php:157
+msgid "Tax label"
+msgstr "Etiqueta der impòst"
+
+#: includes/admin/class-settings-page.php:159
+msgid "Shown in cart, orders and invoices, followed by the percent."
+msgstr "Se mòstre en carret, es comandes e es factures, seguida deth percentatge."
+
+#: includes/admin/class-settings-page.php:165
+msgid "Tax rate priority"
+msgstr "Prioritat dera tarifa"
+
+#: includes/admin/class-settings-page.php:166
+msgid "Must be different from the priority of your VAT rates (usually 1)."
+msgstr "A d'èster diferenta dera prioritat des tues tarifes d'IVA (normauments 1)."
+
+#: includes/admin/class-settings-page.php:178
+msgid "More free tools for Spanish stores"
+msgstr "Mès aisines gratuïtes entà botigues espanhòles"
+
+#: includes/admin/class-settings-page.php:196
+msgid "This tool helps you apply taxes in WooCommerce, but it does not replace the advice of a tax adviser. Review the settings with your adviser."
+msgstr "Aguesta aisina ajude a aplicar impòsti en WooCommerce, mès non substituís er assessorament d'un gestor o conselhèr fiscau. Revisa era configuracion damb eth tòn conselhèr."
+
+#: includes/admin/class-settings-page.php:206
+msgid "Tributia Datos fiscales: NIF, CIF y NIE for WooCommerce"
+msgstr "Tributia Donades fiscaus: NIF, CIF e NIE entà WooCommerce"
+
+#: includes/admin/class-settings-page.php:207
+msgid "Tributia Canarias, Ceuta y Melilla (IGIC and IPSI) for WooCommerce"
+msgstr "Tributia Canàries, Ceuta e Melilla (IGIC e IPSI) entà WooCommerce"
+
+#: includes/admin/class-settings-page.php:208
+msgid "Tributia Exportación para la gestoría for WooCommerce (sales invoice book and tax summary)"
+msgstr "Tributia Exportacion entara gestoria entà WooCommerce (libre de factures emetudes e resum d'impòsti)"
+
+#. translators: %s: support e-mail address (link).
+#: includes/admin/class-settings-page.php:217
+#, php-format
+msgid "Questions or problems? Write to %s."
+msgstr "Dobtes o problèmes? Escriu a %s."
+
+#: includes/class-checkout-opt-in.php:130 includes/class-checkout-opt-in.php:214
+msgid "NIF/NIE (for the equivalence surcharge)"
+msgstr "NIF/NIE (entath recargue d'equivaléncia)"
+
+#: includes/class-checkout-opt-in.php:134
+msgid "Only if you ticked the box above."
+msgstr "Sonque se as marcat era casa de dessús."
+
+#: includes/class-checkout-opt-in.php:215
+msgid "NIF/NIE (only for the equivalence surcharge)"
+msgstr "NIF/NIE (sonque entath recargue d'equivaléncia)"
+
+#: includes/class-checkout-opt-in.php:341
+msgid "I am a retailer in the equivalence surcharge regime (recargo de equivalencia)"
+msgstr "Sò comerciant minorista en regim de recargue d'equivaléncia"
+
+#: includes/class-checkout-opt-in.php:352
+msgid "Companies cannot be in the equivalence surcharge regime. Untick the box or check your tax ID."
+msgstr "Es societats non pòden èster en regim de recargue d'equivaléncia. Desmarca era casa o revisa eth tòn NIF."
+
+#: includes/class-checkout-opt-in.php:354
+msgid "To apply the equivalence surcharge we need your valid NIF or NIE."
+msgstr "Entà aplicar eth recargue d'equivaléncia mos cau eth tòn NIF o NIE valid."
+
+#: includes/class-plugin.php:30
+msgid "Tributia Recargo de Equivalencia for WooCommerce needs WooCommerce to be installed and active."
+msgstr "Tributia Recargue d'Equivaléncia a besonh que WooCommerce sigue installat e actiu."
+
+#: includes/class-plugin.php:123
+msgid "Settings"
+msgstr "Reglatges"
+
+#: includes/class-tax-integration.php:119
+msgid "Equivalence surcharge not charged: the customer is marked as being in the regime, but their tax ID is missing or not valid for the regime. Check the tax ID in the customer profile."
+msgstr "Non s'a cobrat eth recargue d'equivaléncia: eth client ei marcat en regim, mès eth sòn NIF manque o non ei valid entath regim. Revisa eth NIF en perfil deth client."
+
+#: includes/class-user-profile.php:76
+msgid "Regime"
+msgstr "Regim"
+
+#: includes/class-user-profile.php:80
+msgid "This customer is a retailer in the equivalence surcharge regime"
+msgstr "Aguest client ei un comerciant minorista en regim de recargue d'equivaléncia"
+
+#: includes/class-user-profile.php:85
+msgid "NIF/NIE/CIF"
+msgstr "NIF/NIE/CIF"
+
+#: includes/class-user-profile.php:88
+msgid "Only needed if the tax ID is not already saved by the \"Datos fiscales\" plugin."
+msgstr "Sonque cau se eth NIF non ei ja guardat peth plugin «Donades fiscaus»."
+
+#: includes/class-user-profile.php:92
+msgid "Surcharge applies"
+msgstr "S'aplique eth recargue"
+
+#: includes/class-user-profile.php:135
+msgid "Yes (peninsula and Balearic Islands addresses only)."
+msgstr "Òc (sonque damb adreces dera peninsula e Baleares)."
+
+#: includes/class-user-profile.php:137
+msgid "No: the customer is not marked as being in the regime (role or checkbox)."
+msgstr "Non: eth client non ei marcat en regim (ròtle o casa)."
+
+#: includes/class-user-profile.php:139
+msgid "No: the customer has no tax ID."
+msgstr "Non: eth client non a NIF."
+
+#: includes/class-user-profile.php:141
+msgid "No: the tax ID is not a valid Spanish NIF, NIE or CIF."
+msgstr "Non: eth NIF non ei un NIF, NIE o CIF espanhòu valid."
+
+#: includes/class-user-profile.php:143
+msgid "No: companies cannot be in this regime (CIF type not allowed in the settings)."
+msgstr "Non: es societats non pòden èster en aguest regim (tipe de CIF non admetut enes reglatges)."
+
+#: includes/class-user-profile.php:145
+msgid "No."
+msgstr "Non."
+
+#. Plugin Name of the plugin
+#: tributia-recargo-de-equivalencia.php
+msgid "Tributia Recargo de Equivalencia for WooCommerce"
+msgstr "Tributia Recargue d'Equivaléncia entà WooCommerce"
+
+#. Description of the plugin
+#: tributia-recargo-de-equivalencia.php
+msgid "Charges the Spanish equivalence surcharge (recargo de equivalencia) to retailers in that VAT regime, as a separate WooCommerce tax on carts, orders, e-mails and refunds."
+msgstr "Cobre eth recargue d'equivaléncia as comerciants minoristes en aqueth regim d'IVA, coma un impòst pròpi de WooCommerce en carret, comandes, corrèus e reemborsaments."

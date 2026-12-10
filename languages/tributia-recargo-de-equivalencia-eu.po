@@ -1,0 +1,325 @@
+# Copyright (C) Tributia
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: tributia-recargo-de-equivalencia\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: tributia-recargo-de-equivalencia\n"
+"Language: eu\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: includes/admin/class-report-page.php:39 includes/admin/class-report-page.php:85
+msgid "Equivalence surcharge report"
+msgstr "Baliokidetasun-errekarguaren txostena"
+
+#: includes/admin/class-report-page.php:40 includes/admin/class-settings-page.php:38
+msgid "Equivalence surcharge"
+msgstr "Baliokidetasun-errekargua"
+
+#: includes/admin/class-report-page.php:78
+msgid "You do not have permission to see this report."
+msgstr "Ez duzu txosten hau ikusteko baimenik."
+
+#: includes/admin/class-report-page.php:92
+msgid "Month"
+msgstr "Hilabetea"
+
+#: includes/admin/class-report-page.php:93
+msgid "Quarter"
+msgstr "Hiruhilekoa"
+
+#: includes/admin/class-report-page.php:94
+msgid "Year"
+msgstr "Urtea"
+
+#: includes/admin/class-report-page.php:95
+msgid "Date range"
+msgstr "Data-tartea"
+
+#. translators: 1: quarter number, 2: year.
+#: includes/admin/class-report-page.php:108
+#, php-format
+msgid "Q%1$d %2$d"
+msgstr "%1$d. hiruhilekoa, %2$d"
+
+#: includes/admin/class-report-page.php:116
+msgid "Show"
+msgstr "Erakutsi"
+
+#. translators: %s: comma-separated order statuses.
+#: includes/admin/class-report-page.php:122
+#, php-format
+msgid "Orders by creation date with status: %s. Refunds are subtracted on their own date."
+msgstr "Eskaerak, sorrera-dataren arabera, egoera hauekin: %s. Itzulketak beren datan kentzen dira."
+
+#: includes/admin/class-report-page.php:129
+msgid "The period is not valid."
+msgstr "Aldia ez da baliozkoa."
+
+#. translators: 1: first day, 2: last day.
+#: includes/admin/class-report-page.php:151
+#, php-format
+msgid "From %1$s to %2$s"
+msgstr "%1$s eta %2$s bitartean"
+
+#: includes/admin/class-report-page.php:157
+msgid "Surcharge rate"
+msgstr "Errekargu-tasa"
+
+#: includes/admin/class-report-page.php:158
+msgid "Taxable base"
+msgstr "Zerga-oinarria"
+
+#: includes/admin/class-report-page.php:159
+msgid "Surcharge"
+msgstr "Errekargua"
+
+#: includes/admin/class-report-page.php:160
+msgid "Orders"
+msgstr "Eskaerak"
+
+#: includes/admin/class-report-page.php:161
+msgid "Refunds"
+msgstr "Itzulketak"
+
+#: includes/admin/class-report-page.php:166
+msgid "No surcharge in this period."
+msgstr "Ez dago errekargurik aldi honetan."
+
+#: includes/admin/class-report-page.php:180
+msgid "Total"
+msgstr "Guztira"
+
+#: includes/admin/class-settings-page.php:55 includes/class-user-profile.php:72
+msgid "Equivalence surcharge (recargo de equivalencia)"
+msgstr "Baliokidetasun-errekargua"
+
+#: includes/admin/class-settings-page.php:56
+msgid "Customers in the regime pay the surcharge on top of VAT, on the same base (shipping included), only for addresses in the peninsula and the Balearic Islands. A valid Spanish tax ID is required."
+msgstr "Araubideko bezeroek errekargua ordaintzen dute BEZaz gain, zerga-oinarri berean (bidalketa barne), penintsulako eta Balear Uharteetako helbideetan soilik. Espainiako NIF baliozkoa derrigorrezkoa da."
+
+#: includes/admin/class-settings-page.php:61
+msgid "Who pays it"
+msgstr "Nork ordaintzen duen"
+
+#: includes/admin/class-settings-page.php:62
+msgid "Customers with the role \"Cliente con recargo de equivalencia\""
+msgstr "«Cliente con recargo de equivalencia» rola duten bezeroak"
+
+#: includes/admin/class-settings-page.php:68
+msgid "Customers with the \"equivalence surcharge\" box ticked in their user profile"
+msgstr "Erabiltzaile-profilean «baliokidetasun-errekargua» laukitxoa markatuta duten bezeroak"
+
+#: includes/admin/class-settings-page.php:74
+msgid "Buyers who tick \"I am a retailer in the equivalence surcharge regime\" at checkout (a valid NIF or NIE is required)"
+msgstr "Ordainketa-orrian «Baliokidetasun-errekarguaren araubideko txikizkako merkataria naiz» markatzen duten erosleak (NIF edo NIE baliozkoa eskatzen da)"
+
+#: includes/admin/class-settings-page.php:80
+msgid "Allowed CIF types"
+msgstr "Onartutako CIF motak"
+
+#: includes/admin/class-settings-page.php:81
+msgid "NIF and NIE are always accepted. Comma-separated CIF entity letters also accepted (default E, J: comunidades de bienes and sociedades civiles). Check it with your adviser."
+msgstr "NIF eta NIE beti onartzen dira. Onartutako CIF letrak, komaz bereizita (lehenetsiak E, J: ondasun-erkidegoak eta sozietate zibilak). Egiaztatu zure aholkulariarekin."
+
+#: includes/admin/class-settings-page.php:93
+#, php-format
+msgid "Default surcharge by VAT rate (%)"
+msgstr "Errekargu lehenetsia BEZ tasaren arabera (%)"
+
+#: includes/admin/class-settings-page.php:94
+msgid "Values of art. 161 of the Spanish VAT law. They are editable defaults."
+msgstr "BEZaren Legearen 161. artikuluko balioak. Balio lehenetsi editagarriak dira."
+
+#: includes/admin/class-settings-page.php:99
+#, php-format
+msgid "VAT 21 %"
+msgstr "BEZ 21 %"
+
+#: includes/admin/class-settings-page.php:100
+#, php-format
+msgid "VAT 10 %"
+msgstr "BEZ 10 %"
+
+#: includes/admin/class-settings-page.php:101
+#, php-format
+msgid "VAT 4 %"
+msgstr "BEZ 4 %"
+
+#: includes/admin/class-settings-page.php:102
+#, php-format
+msgid "VAT 0 %"
+msgstr "BEZ 0 %"
+
+#: includes/admin/class-settings-page.php:103
+msgid "Tobacco (tax classes named \"tabaco\" or \"tobacco\")"
+msgstr "Tabakoa («tabaco» edo «tobacco» izeneko zerga-klaseak)"
+
+#: includes/admin/class-settings-page.php:122
+#, php-format
+msgid "Surcharge by tax class (%)"
+msgstr "Errekargua zerga-klasearen arabera (%)"
+
+#: includes/admin/class-settings-page.php:123
+msgid "Leave empty to use the default for the VAT rate of the class. Classes with another VAT rate get no surcharge unless you type one."
+msgstr "Utzi hutsik klasearen BEZ tasari dagokion balio lehenetsia erabiltzeko. Beste BEZ tasa bat duten klaseek ez dute errekargurik izango, zuk bat idazten ez baduzu."
+
+#: includes/admin/class-settings-page.php:126
+msgid "Standard rate"
+msgstr "Tasa estandarra"
+
+#: includes/admin/class-settings-page.php:135
+msgid "No Spanish VAT rate found for this class."
+msgstr "Ez da Espainiako BEZ tasarik aurkitu klase honetarako."
+
+#. translators: %s: VAT percent.
+#: includes/admin/class-settings-page.php:137
+#, php-format
+msgid "VAT %s %%"
+msgstr "BEZ %s %%"
+
+#: includes/admin/class-settings-page.php:138
+msgid "none"
+msgstr "bat ere ez"
+
+#: includes/admin/class-settings-page.php:151
+msgid "Advanced"
+msgstr "Aurreratua"
+
+#: includes/admin/class-settings-page.php:152
+msgid "The plugin manages its own tax rates with the country code \"ZZ\" (they never apply on their own). Do not edit them in the tax tables."
+msgstr "Pluginak bere zerga-tasak kudeatzen ditu «ZZ» herrialde-kodearekin (ez dira inoiz berez aplikatzen). Ez editatu zerga-tauletan."
+
+#: includes/admin/class-settings-page.php:157
+msgid "Tax label"
+msgstr "Zergaren etiketa"
+
+#: includes/admin/class-settings-page.php:159
+msgid "Shown in cart, orders and invoices, followed by the percent."
+msgstr "Saskian, eskaeretan eta fakturetan erakusten da, ehunekoarekin batera."
+
+#: includes/admin/class-settings-page.php:165
+msgid "Tax rate priority"
+msgstr "Tasaren lehentasuna"
+
+#: includes/admin/class-settings-page.php:166
+msgid "Must be different from the priority of your VAT rates (usually 1)."
+msgstr "Zure BEZ tasen lehentasunaren desberdina izan behar du (normalean 1)."
+
+#: includes/admin/class-settings-page.php:178
+msgid "More free tools for Spanish stores"
+msgstr "Doako tresna gehiago Espainiako dendentzat"
+
+#: includes/admin/class-settings-page.php:196
+msgid "This tool helps you apply taxes in WooCommerce, but it does not replace the advice of a tax adviser. Review the settings with your adviser."
+msgstr "Tresna honek WooCommercen zergak aplikatzen laguntzen du, baina ez ditu ordezten gestoria edo zerga-aholkulari baten aholkuak. Berrikusi konfigurazioa zure aholkulariarekin."
+
+#: includes/admin/class-settings-page.php:206
+msgid "Tributia Datos fiscales: NIF, CIF y NIE for WooCommerce"
+msgstr "Tributia Datu fiskalak: NIF, CIF eta NIE WooCommercerako"
+
+#: includes/admin/class-settings-page.php:207
+msgid "Tributia Canarias, Ceuta y Melilla (IGIC and IPSI) for WooCommerce"
+msgstr "Tributia Kanariak, Ceuta eta Melilla (IGIC eta IPSI) WooCommercerako"
+
+#: includes/admin/class-settings-page.php:208
+msgid "Tributia Exportación para la gestoría for WooCommerce (sales invoice book and tax summary)"
+msgstr "Tributia Esportazioa gestoriarako WooCommercerako (jaulkitako fakturen liburua eta zergen laburpena)"
+
+#. translators: %s: support e-mail address (link).
+#: includes/admin/class-settings-page.php:217
+#, php-format
+msgid "Questions or problems? Write to %s."
+msgstr "Zalantzak edo arazoak? Idatzi helbide honetara: %s."
+
+#: includes/class-checkout-opt-in.php:130 includes/class-checkout-opt-in.php:214
+msgid "NIF/NIE (for the equivalence surcharge)"
+msgstr "NIF/NIE (baliokidetasun-errekargurako)"
+
+#: includes/class-checkout-opt-in.php:134
+msgid "Only if you ticked the box above."
+msgstr "Goiko laukitxoa markatu baduzu soilik."
+
+#: includes/class-checkout-opt-in.php:215
+msgid "NIF/NIE (only for the equivalence surcharge)"
+msgstr "NIF/NIE (baliokidetasun-errekargurako soilik)"
+
+#: includes/class-checkout-opt-in.php:341
+msgid "I am a retailer in the equivalence surcharge regime (recargo de equivalencia)"
+msgstr "Baliokidetasun-errekarguaren araubideko txikizkako merkataria naiz"
+
+#: includes/class-checkout-opt-in.php:352
+msgid "Companies cannot be in the equivalence surcharge regime. Untick the box or check your tax ID."
+msgstr "Sozietateak ezin dira baliokidetasun-errekarguaren araubidean egon. Kendu laukitxoaren marka edo berrikusi zure NIFa."
+
+#: includes/class-checkout-opt-in.php:354
+msgid "To apply the equivalence surcharge we need your valid NIF or NIE."
+msgstr "Baliokidetasun-errekargua aplikatzeko, zure NIF edo NIE baliozkoa behar dugu."
+
+#: includes/class-plugin.php:30
+msgid "Tributia Recargo de Equivalencia for WooCommerce needs WooCommerce to be installed and active."
+msgstr "Tributia Baliokidetasun-errekargua pluginak WooCommerce instalatuta eta aktibatuta behar du."
+
+#: includes/class-plugin.php:123
+msgid "Settings"
+msgstr "Ezarpenak"
+
+#: includes/class-tax-integration.php:119
+msgid "Equivalence surcharge not charged: the customer is marked as being in the regime, but their tax ID is missing or not valid for the regime. Check the tax ID in the customer profile."
+msgstr "Ez da baliokidetasun-errekargua kobratu: bezeroa erregimenean dagoela markatuta dago, baina bere NIFa falta da edo ez da baliozkoa erregimenerako. Berrikusi NIFa bezeroaren profilean."
+
+#: includes/class-user-profile.php:76
+msgid "Regime"
+msgstr "Araubidea"
+
+#: includes/class-user-profile.php:80
+msgid "This customer is a retailer in the equivalence surcharge regime"
+msgstr "Bezero hau baliokidetasun-errekarguaren araubideko txikizkako merkataria da"
+
+#: includes/class-user-profile.php:85
+msgid "NIF/NIE/CIF"
+msgstr "NIF/NIE/CIF"
+
+#: includes/class-user-profile.php:88
+msgid "Only needed if the tax ID is not already saved by the \"Datos fiscales\" plugin."
+msgstr "«Datu fiskalak» pluginak NIFa gordeta ez badu soilik behar da."
+
+#: includes/class-user-profile.php:92
+msgid "Surcharge applies"
+msgstr "Errekargua aplikatzen da"
+
+#: includes/class-user-profile.php:135
+msgid "Yes (peninsula and Balearic Islands addresses only)."
+msgstr "Bai (penintsulako eta Balear Uharteetako helbideetan soilik)."
+
+#: includes/class-user-profile.php:137
+msgid "No: the customer is not marked as being in the regime (role or checkbox)."
+msgstr "Ez: bezeroa ez dago araubidean markatuta (rola edo laukitxoa)."
+
+#: includes/class-user-profile.php:139
+msgid "No: the customer has no tax ID."
+msgstr "Ez: bezeroak ez du NIFik."
+
+#: includes/class-user-profile.php:141
+msgid "No: the tax ID is not a valid Spanish NIF, NIE or CIF."
+msgstr "Ez: NIFa ez da Espainiako NIF, NIE edo CIF baliozkoa."
+
+#: includes/class-user-profile.php:143
+msgid "No: companies cannot be in this regime (CIF type not allowed in the settings)."
+msgstr "Ez: sozietateak ezin dira araubide honetan egon (CIF mota ez dago onartuta ezarpenetan)."
+
+#: includes/class-user-profile.php:145
+msgid "No."
+msgstr "Ez."
+
+#. Plugin Name of the plugin
+#: tributia-recargo-de-equivalencia.php
+msgid "Tributia Recargo de Equivalencia for WooCommerce"
+msgstr "Tributia Baliokidetasun-errekargua WooCommercerako"
+
+#. Description of the plugin
+#: tributia-recargo-de-equivalencia.php
+msgid "Charges the Spanish equivalence surcharge (recargo de equivalencia) to retailers in that VAT regime, as a separate WooCommerce tax on carts, orders, e-mails and refunds."
+msgstr "Baliokidetasun-errekargua kobratzen die BEZaren araubide horretako txikizkako merkatariei, WooCommerceko zerga berezi gisa, saskietan, eskaeretan, mezu elektronikoetan eta itzulketetan."
